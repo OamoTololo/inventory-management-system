@@ -1,0 +1,103 @@
+/** Variable Section */
+:root {
+    --primary-color: #2563eb;
+}
+/** Variable Section */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/** Body Section */
+body {
+    background: url('/images/login-background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Arial', sans-serif;
+}
+/** Body Section */
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 100px;
+}
+
+/** Login Section */
+.login-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.login-header h1 {
+    font-size: 60px;
+    color: var(--primary-color);
+    padding: 0px;
+    margin: 0px;
+}
+
+.login-header p {
+    color: var(--primary-color);
+    font-size: 50px;
+    margin: 0px;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+.login-header p::after {
+    content: '';
+    display: block;
+    height: 5px;
+    background-color: var(--primary-color);
+    margin: 0 auto;
+}
+
+.login-body form{
+    margin: 0 auto;
+    width: 450px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 50px;
+    border: 1px solid #fff;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-top: 30px;
+}
+
+.form-group label {
+    display: block;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.form-group input {
+    height: 30px;
+    width: 100%;
+    border: 1px solid var(--primary-color);
+    font-size: 20px;
+    padding: 5px;
+    text-align: center;
+    border-radius: 5px;
+    font-style: italic;
+    
+}
+
+.login-button-container {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.login-button-container button {
+    font-size: 20px;
+    padding: 10px 40px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/** Login Section */
